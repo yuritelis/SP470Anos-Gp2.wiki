@@ -10,6 +10,7 @@ O projeto de 479 anos de São Paulo é um jogo feito com a engine Unity que util
 - [Personagens](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Personagens)
 - [Locais](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Locais)
 - [Músicas](https://github.com/yuritelis/SP479Anos-Gp2/wiki/M%C3%BAsicas)
+- [Fases](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Fases)
 
 ## Referencias
 - Jogo
