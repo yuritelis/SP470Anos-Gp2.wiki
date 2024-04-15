@@ -1,5 +1,5 @@
 # Bem Vindo a Wiki do Jogo dos 479 Anos de SP
-
+- **Autores**: 
 ## O que é esse projeto?
 O projeto de 479 anos de São Paulo é um jogo feito com a engine Unity que utiliza da linguagem C#. O projeto visa a representação de diferentes áreas da região metropolitana de São Paulo, além de utilizar animais, lendas, músicas e figuras históricas importantes para a cidade.
 
