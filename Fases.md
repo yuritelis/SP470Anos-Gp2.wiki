@@ -1,31 +1,31 @@
 # Fases do jogo
 
 ## Fase 1
-- Música de Referencia: Descrição
-- Local de Referencia: Descrição
+- Música de Referencia: A decidir
+- Local de Referencia: Memorial da América Latina
 
-Descrição da fase
+DJ BTV está preso numa gaiola dentro de um compartimento da Mão do Memorial da América Latina e o Caramelo precisa resolver um puzzle para abrir a Mão e salvar o BTV.
 
 ## Fase 2
-- Música de Referencia: Descrição
-- Local de Referencia: Descrição
+- Música de Referencia: A decidir
+- Local de Referencia: Baixo Augusta
 
-Descrição da fase
+Júnior vai estar preso no topo de um prédio, sendo necessário uma rota pulando entre os prédios.
 
 ## Fase 3
-- Música de Referencia: Descrição
-- Local de Referencia: Descrição
+- Música de Referencia: Pelados em Santos
+- Local de Referencia: Estrada Velha de Santos
 
-Descrição da fase
+A Bentinha estará sendo levada de barco através do rio.
 
 ## Fase 4
-- Música de Referencia: Descrição
-- Local de Referencia: Descrição
+- Música de Referencia: A decidir
+- Local de Referencia: Minhocão
 
-Descrição da fase
+Ayrton Senna vai disputar uma corrida com o veículo dos traficantes para ajudar o caramelo a alcançar o carro para salvar o Renatão.
 
 ## Fase 5
-- Música de Referencia: Descrição
-- Local de Referencia: Descrição
+- Música de Referencia: A decidir
+- Local de Referencia: A decidir
 
 Descrição da fase
