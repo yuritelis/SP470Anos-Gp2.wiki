@@ -4,11 +4,19 @@
 - Música de Referencia
 - Local de Referencia
 Descrição da fase
-## Fase 1
+## Fase 2
 - Música de Referencia
 - Local de Referencia
 Descrição da fase
-## Fase 1
+## Fase 3
+- Música de Referencia
+- Local de Referencia
+Descrição da fase
+## Fase 4
+- Música de Referencia
+- Local de Referencia
+Descrição da fase
+## Fase 5
 - Música de Referencia
 - Local de Referencia
 Descrição da fase
