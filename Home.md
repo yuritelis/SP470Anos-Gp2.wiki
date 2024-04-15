@@ -6,7 +6,7 @@ O projeto de 479 anos de São Paulo é um jogo feito com a engine Unity que util
 <img src="https://cognatis.com.br/wp-content/uploads/2021/01/Sao-Paulo-467-banner-1.jpg">
 
 ## Elementos do jogo
-- [Enredo]()
+- [Enredo](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Enredo)
 - [Personagens](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Personagens)
 - [Locais]()
 - [Músicas]()
