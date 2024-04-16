@@ -1,5 +1,5 @@
 # Bem Vindo a Wiki do Jogo dos 470 Anos de SP
-- **Autores**: 
+- **Autores**: Filipe Custodio Gonçalves, Gustavo Henrique Moraes Rocillo, João Lucas dos Anjos Pinto e Yuri Telis Garcia
 ## O que é esse projeto?
 O projeto de 470 anos de São Paulo é um jogo feito com a engine Unity que utiliza da linguagem C#. O projeto visa a representação de diferentes áreas da região metropolitana de São Paulo, além de utilizar animais, lendas, músicas e figuras históricas importantes para a cidade.
 
