@@ -25,7 +25,7 @@ Bentinha se mudou recentemente para São Paulo. Ao ir para o bailão do BTV acab
 ![Cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/cutia.jpg)
 
 ## Lobo-guará
-Júnior é um playboy herdeiro torcedor do Palmeiras que mora na região do Baixo Augusta e foi para o baile do DJ BTV por querer pagar de "cria de favela".
+Júnior é um playboy herdeiro torcedor do Palmeiras que mora na região do Baixo Augusta e foi para o baile do DJ BTV por querer pagar de "cria de favela". <br>
   -**Animal Real**: animal característico do Brasil que estampou a nota de 200 reais. <br>
 ![Lobo-guará](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/lobo%20guara.jpg)
 
