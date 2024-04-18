@@ -24,6 +24,11 @@ Bentinha se mudou recentemente para São Paulo. Ao ir para o bailão do BTV acab
   -**Animal Real**: roedor pequeno do interior de São Paulo. <br>
 ![Cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/cutia.jpg)
 
+## Lobo-guará
+Júnior é um playboy herdeiro torcedor do Palmeiras que mora na região do Baixo Augusta e foi para o baile do DJ BTV por querer pagar de "cria de favela".
+  -**Animal Real**: animal característico do Brasil que estampou a nota de 200 reais. <br>
+![Lobo-guará](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/lobo%20guara.jpg)
+
 ## Ayrton Senna
 O grande piloto de Fórmula 1 vai ajudar o protagonista a alcançar os captores com seu carro no Minhocão. <br>
   -**Pessoa Real**: grande piloto de Fórmula 1 nascido em São Paulo considerado um herói nacional. <br>
