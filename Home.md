@@ -9,7 +9,6 @@ O projeto de 470 anos de São Paulo é um jogo feito com a engine Unity que util
 - [Enredo](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Enredo)
 - [Personagens](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Personagens)
 - [Locais](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Locais)
-- [Músicas](https://github.com/yuritelis/SP479Anos-Gp2/wiki/M%C3%BAsicas)
 - [Fases](https://github.com/yuritelis/SP479Anos-Gp2/wiki/Fases)
 
 ## Referencias
