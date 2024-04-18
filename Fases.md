@@ -22,7 +22,7 @@ A Bentinha estará sendo levada de barco através do rio.
 - Música de Referencia: Tema da Vitória - Eduardo Souto Neto
 - Local de Referencia: Minhocão
 
-Ayrton Senna vai disputar uma corrida com o veículo dos traficantes para ajudar o caramelo a alcançar o carro para salvar o Renatão.
+Caramelo e Ayrton Senna vão perseguir o veículo dos traficantes para alcançá-los e salvar o Renatão.
 
 ## Fase 5
 - Música de Referencia: A decidir
