@@ -16,7 +16,7 @@ Júnior vai estar preso no topo de um prédio, sendo necessário uma rota puland
 - Música de Referencia: Pelados em Santos - Mamonas Assassinas
 - Local de Referencia: Estrada Velha de Santos
 
-A Bentinha estará sendo levada de barco através do rio.
+A Bentinha estará sendo levada de barco através do rio e o Caramelo juntamente do Velho Pácu irão seguí-los até conseguir resgatar a Bentinha.
 
 ## Fase 4
 - Música de Referencia: Tema da Vitória - Eduardo Souto Neto
