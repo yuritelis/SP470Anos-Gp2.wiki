@@ -1,3 +1,4 @@
-Caramelo vai começar o jogo recebendo a missão do Velho Pácu para ir no Memorial da América Latina salvar o DJ BTV.
-Após salvar o DJ BTV, ele vai para o metrô onde o Velho Pácu vai lhe guiar para a próxima missão.
-Na próxima missão, ele vai para o Baixo Augusta libertar o Júnior
+- Caramelo vai começar o jogo recebendo a missão do Velho Pácu para ir no Memorial da América Latina salvar o DJ BTV. Após salvar o DJ BTV, ele vai para o metrô onde o Velho Pácu vai lhe guiar para a próxima missão.
+- Na próxima missão, ele vai para o Baixo Augusta libertar o Júnior que estava preso no topo do prédio. Ao concluir a fase, ele volta para o metrô, recebendo mais informações do Velho Pácu.
+- Seu próximo local é a Estrada Velha de Santos, onde o Caramelo precisa salvar a Bentinha da ATA com uma perseguição épica de barco pela represa Billings. O Caramelo vai para a estação mais próxima após ajudar a Bentinha e segue para a próxima fase.
+- Ao chegar no Minhocão, o Velho Pácu informa que os traficantes estão fugindo numa van, mas diz que chamou uma ajuda para o Caramelo, assim o Caramelo juntamente de Ayrton Senna correm pelo viaduto para alcançar a van e libertar o Renatão.
