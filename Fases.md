@@ -1,25 +1,25 @@
 # Fases do jogo
 
 ## Fase 1
-- Música de Referencia: A decidir
+- Música de Referencia: Batida genérica de funk paulista
 - Local de Referencia: Memorial da América Latina
 
 DJ BTV está preso numa gaiola dentro de um compartimento da Mão do Memorial da América Latina e o Caramelo precisa resolver um puzzle para abrir a Mão e salvar o BTV.
 
 ## Fase 2
-- Música de Referencia: A decidir
+- Música de Referencia: Mlks de SP - Recayd Mob
 - Local de Referencia: Baixo Augusta
 
 Júnior vai estar preso no topo de um prédio, sendo necessário uma rota pulando entre os prédios.
 
 ## Fase 3
-- Música de Referencia: Pelados em Santos
+- Música de Referencia: Pelados em Santos - Mamonas Assassinas
 - Local de Referencia: Estrada Velha de Santos
 
 A Bentinha estará sendo levada de barco através do rio.
 
 ## Fase 4
-- Música de Referencia: A decidir
+- Música de Referencia: Tema da Vitória - Eduardo Souto Neto
 - Local de Referencia: Minhocão
 
 Ayrton Senna vai disputar uma corrida com o veículo dos traficantes para ajudar o caramelo a alcançar o carro para salvar o Renatão.
