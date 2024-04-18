@@ -1,2 +1,1 @@
-# Enredo
-História...
+O DJ BTV estava fazendo um baile e todos os animais estavam se divertindo e curtindo a festa, até que chegaram os traficantes "ATA" (Associação dos Traficantes Anônimos) e raptaram os principais animais da fauna paulista. O Caramelo foi um dos únicos que não foi capturado, pois ficou em casa ao invés de ir para o baile. No dia seguinte, o Velho Pácu lhe dá a notícia de que seus amigos foram pegos pela ATA e iria passar a localização de onde estão presos. E agora o protagonista Caramelo precisa salvá-los do contrabando ilegal.
