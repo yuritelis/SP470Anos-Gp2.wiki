@@ -1,6 +1,6 @@
 # Personagens
-## Caramelo
-O cachorro caramelo é o protagonista do jogo, tendo o dever de socorrer seus amigos das garras dos traficantes de animais. <br>
+## Cachorro Caramelo
+O seu nome é Caramelo, e o protagonista do jogo, tendo o dever de socorrer seus amigos das garras dos traficantes de animais. <br>
   -**Animal Real**: cachorro característico do Brasil. <br>
 ![Cachorro Vira-Lata "Caramelo"](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/caramelo.jpg)
 
