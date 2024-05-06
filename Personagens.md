@@ -32,16 +32,16 @@
 
 ## Cutia
   - **Nome:** Bentinha. <br>
-  - **Função no jogo:** ela vai ser salva <br>
-  - **Personalidade:** <br>
-  - **Comportamento:**  <br>
+  - **Função no jogo:** ela vai ser salva pelo Caramelo no prédio do lobo guará e vai falar onde a harpia está após ouvir o lobo guará contando. <br>
+  - **Personalidade:** é calma e dócil, vindo do interior de São Paulo para a capital oara ter mais chances de trabalho e acompanhar seu time do coração de perto, o São Paulo. <br>
+  - **Comportamento:** vai estar dentro de uma jaula juntamente de outros animais que foram capturados, andando de um lado pro outro, e quando chega perto, ela conversa com o protagonista, contando tudo o que sabe. <br>
   - **Animal Real:** roedor pequeno do interior de São Paulo. <br>
 ![Cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/cutia.jpg)
 
 ## Lobo-guará
   - **Nome:** Júnior. <br>
   - **Função no jogo:**  <br>
-  - **Personalidade:** Júnior é um playboy herdeiro torcedor do Palmeiras que mora na região do Baixo Augusta e foi para o baile do DJ BTV por querer pagar de "cria de favela". <br>
+  - **Personalidade:**  <br>
   - **Comportamento:**  <br>
   - **Animal Real:** animal característico do Brasil que estampou a nota de 200 reais. <br>
 ![Lobo-guará](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/lobo%20guara.jpg)
