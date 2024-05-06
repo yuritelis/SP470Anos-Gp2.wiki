@@ -2,55 +2,54 @@
 ## Cachorro Caramelo
   - **Nome:** Caramelo. <br>
   - **Função no jogo:** é o protagonista do jogo, tendo o dever de socorrer seus amigos das garras da Harpia e seu capangas. <br>
-  - **Personalidade:** <br>
-  - **Comportamento:**  <br>
-  -**Animal Real**: cachorro característico do Brasil. <br>
+  - **Personalidade:** ele é gentil e bem dócil, porém é apressado, o que o leva a tomar decisões precipitadas. <br>
+  - **Animal Real:** cachorro característico do Brasil. <br>
 ![Cachorro Vira-Lata "Caramelo"](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/caramelo.jpg)
 
 ## Bem-te-vi
   - **Nome:** DJ BTV. <br>
-  - **Descrição:** DJ BTV é um grande DJ de Funk no mundo dos animais, suas festas são as mais badaladas de São Paulo. <br>
-  - **Personalidade:** <br>
-  - **Comportamento:**  <br>
+  - **Função no jogo:** ele será um dos personagens que precisam ser salvos pelo Caramelo. O BTV foi sequestrado pela harpia por ser contra a ditadura que foi imposta, tendo instituído uma rádio na qual faz críticas abertas sobre o soberania. <br>
+  - **Personalidade:** DJ BTV é um dj famoso de São Paulo, muito animado e festeiro, e possui uma personalidade forte. <br>
+  - **Comportamento:** ele vai estar preso em uma gaiola no Memorial da América Latina. No fim vai ser salvo pelo Caramelo e irá o acompanhar sorrateiramente em sua jornada. <br>
   - **Animal Real:** pássaro comumente visto no Brasil com o seu canto marcante. <br>
 ![Passarinho Bem-Te-Vi](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/bemtevi.jpg)
 
 ## Pacu
   - **Nome:** Velho Pácu. <br>
-  - **Descrição:** o Velho Pácu vai dar as missões para o Caramelo através dos esgotos no começo de cada fase. <br>
-  - **Personalidade:** <br>
-  - **Comportamento:**  <br>
-  - **Animal Real**: peixe grande do território brasileiro. <br>
+  - **Função no jogo:** o Velho Pácu vai dar as missões para o Caramelo através dos esgotos no começo de cada fase. <br>
+  - **Personalidade:** ele é um velho muito sábio, gentil e quase onisciente, sabendo de praticamente tudo o que acontece no mundo. <br>
+  - **Comportamento:** ele sai do esgoto e auxilia o Caramelo, dando conselhos para continuar a sua jornada. <br>
+  - **Animal Real:** peixe grande do território brasileiro. <br>
 ![Peixe Pacu](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/pacu.jpg)
 
 ## Águia Harpia
   - **Nome:** Renatão. <br>
-  - **Descrição:** Renatão é um torcedor ávido do Corinthians, fazendo da torcida do Pavilhão 9. <br>
-  - **Personalidade:** <br>
-  - **Comportamento:**  <br>
-  - **Animal Real**: maior ave de rapina do Brasil. <br>
+  - **Função no jogo:** a harpia é a vilã do jogo, querendo impor o seu império ditatorial no Brasil e punindo aqueles que vão contra. <br>
+  - **Personalidade:** faz parte da torcida do Corinthians e é muito estressada, arrogante e autoritária, sempre está humilhando o lobo guará. Porém, é muito covarde, fazendo com que Júnior faça todo o trabalho sujo. <br>
+  - **Comportamento:** a harpia só aparece na fase final, dentro do palácio, enfrentando o Caramelo para tentar manter a sua tirania em pé. <br>
+  - **Animal Real:** maior ave de rapina do Brasil. <br>
 ![Águia Harpia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/harpia.jpg)
 
 ## Cutia
   - **Nome:** Bentinha. <br>
-  - **Descrição:** Bentinha se mudou recentemente para São Paulo. Ao ir para o bailão do BTV acabou por ser sequestrada. <br>
+  - **Função no jogo:** ela vai ser salva <br>
   - **Personalidade:** <br>
   - **Comportamento:**  <br>
-  - **Animal Real**: roedor pequeno do interior de São Paulo. <br>
+  - **Animal Real:** roedor pequeno do interior de São Paulo. <br>
 ![Cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/cutia.jpg)
 
 ## Lobo-guará
   - **Nome:** Júnior. <br>
-  - **Descrição:** Júnior é um playboy herdeiro torcedor do Palmeiras que mora na região do Baixo Augusta e foi para o baile do DJ BTV por querer pagar de "cria de favela". <br>
-  - **Personalidade:** <br>
+  - **Função no jogo:**  <br>
+  - **Personalidade:** Júnior é um playboy herdeiro torcedor do Palmeiras que mora na região do Baixo Augusta e foi para o baile do DJ BTV por querer pagar de "cria de favela". <br>
   - **Comportamento:**  <br>
-  - **Animal Real**: animal característico do Brasil que estampou a nota de 200 reais. <br>
+  - **Animal Real:** animal característico do Brasil que estampou a nota de 200 reais. <br>
 ![Lobo-guará](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/lobo%20guara.jpg)
 
 ## Ayrton Senna
   - **Nome:** Ayrton Senna. <br>
-  - **Descrição:** O grande piloto de Fórmula 1 vai ajudar o protagonista a alcançar os captores com seu carro no Minhocão. <br>
+  - **Função no jogo:** o grande piloto de Fórmula 1 vai ajudar o protagonista a alcançar os captores com seu carro no Minhocão. <br>
   - **Personalidade:** <br>
   - **Comportamento:**  <br>
-  - **Pessoa Real**: grande piloto de Fórmula 1 nascido em São Paulo considerado um herói nacional. <br>
+  - **Pessoa Real:** grande piloto de Fórmula 1 nascido em São Paulo considerado um herói nacional. <br>
 ![Piloto Ayrton Senna](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/ayrton%20senna.jpg)
