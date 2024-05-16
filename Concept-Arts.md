@@ -4,8 +4,8 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ## Personagens
 ### Caramelo
 #### Detalhes do personagem
-- **Cores do personagem:** a cor original do animal e ele utiliza a camiseta amarela do Brasil com detalhes verde. <br>
-- **Roupa do personagem:** 
+- **Cores do personagem:** a cor original do animal. <br>
+- **Roupa do personagem:** ele utiliza a camiseta amarela do Brasil com detalhes verde. <br>
 #### Concepts do personagem
 
 
