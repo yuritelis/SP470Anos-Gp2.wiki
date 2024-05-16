@@ -39,17 +39,17 @@
 ![Cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/cutia.jpg)
 
 ## Lobo-guará
-  - **Nome:** Júnior. <br>
-  - **Função no jogo:**  <br>
-  - **Personalidade:**  <br>
-  - **Comportamento:**  <br>
+  - **Nome:** Júnior/Juninhos<br>
+  - **Função no jogo:** Vai ser o inimigo principal, com algumas variantes sendo a principal o Lobo Guará chefe que manda nos outros lobos.  <br>
+  - **Personalidade:** eles vão ser violentos, com exceção do chefe que será mais frio em relação aos diversos Lobo-guará <br>
+  - **Comportamento:**  os Juninhos serão inimigos que vai ser como NPC e ira atacar o Caramelo. o Chefe Junior ficara sempre por trás da cena e só terá uma aparição nas ultimas fases atrás do Caramelo e Senna <br>
   - **Animal Real:** animal característico do Brasil que estampou a nota de 200 reais. <br>
 ![Lobo-guará](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/lobo%20guara.jpg)
 
 ## Ayrton Senna
   - **Nome:** Ayrton Senna. <br>
-  - **Função no jogo:** o grande piloto de Fórmula 1 vai ajudar o protagonista a alcançar os captores com seu carro no Minhocão. <br>
-  - **Personalidade:** <br>
-  - **Comportamento:**  <br>
+  - **Função no jogo:** o grande piloto de Fórmula 1 vai ajudar o protagonista a alcançar os captores com seu carro na Estrada velha de Santos. <br>
+  - **Personalidade:** Senna é legal e carismatico<br>
+  - **Comportamento:** Concentrado em pilotar o carro e salva o Caramelo de Junior e leva ao Palacio <br>
   - **Pessoa Real:** grande piloto de Fórmula 1 nascido em São Paulo considerado um herói nacional. <br>
 ![Piloto Ayrton Senna](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/ayrton%20senna.jpg)
