@@ -3,14 +3,14 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 
 ## Personagens
 ### Concepts gerais
-![Concept art de quase todos os personagens](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concept%20arts/concept1.jpg) <br>
+![Concept art de quase todos os personagens](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens1.jpg) <br>
 
 ### Caramelo
 #### Detalhes do personagem
 - **Cores do personagem:** a cor original do animal. <br>
 - **Roupa do personagem:** ele utiliza a camiseta amarela do Brasil com detalhes verde. <br>
 #### Concepts do personagem
-![Concept art do cachorro caramelo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concept%20arts/concept2.jpg) <br>
+![Concept art do cachorro caramelo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/caramelo1.jpg) <br>
 
 ### Pacu
 #### Detalhes do personagem
@@ -66,31 +66,31 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 
 ### Concepts gerais
 
-### Fase 1
+### Fase Baixo Augusta
+#### Detalhes da fase
+- 
+#### Concepts da fase
+![Concept art do Baixo Augusta](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/baixoaugusta1.jpg)
+
+### Fase Memorial da América Latina
 #### Detalhes da fase
 - 
 #### Concepts da fase
 
 
-### Fase 2
+### Fase Minhocão
 #### Detalhes da fase
 - 
 #### Concepts da fase
 
 
-### Fase 3
+### Fase Estrada Velha de Santos
 #### Detalhes da fase
 - 
 #### Concepts da fase
 
 
-### Fase 4
-#### Detalhes da fase
-- 
-#### Concepts da fase
-
-
-### Fase 5
+### Fase Palácio Horto
 #### Detalhes da fase
 - 
 #### Concepts da fase
