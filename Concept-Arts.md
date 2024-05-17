@@ -64,6 +64,8 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ## Fases
 As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia dominou São Paulo inteira e a floresta começou a tomar conta das edificações. As ruas, casas, prédios, tudo o que antes estava intacto, agora está destruído e onde tinha alegria, agora não tinha mais ninguém. O ambiente visa mostrar a destruição causada pela soberania da harpia.
 
+### Concepts gerais
+
 ### Fase 1
 #### Detalhes da fase
 - 
