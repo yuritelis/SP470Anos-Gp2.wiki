@@ -2,6 +2,10 @@
 Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo para o projeto dos 470 anos de São Paulo.
 
 ## Personagens
+### Concepts gerais
+![Concept art de quase todos os personagens](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concept%20arts/concept1.jpg) <br>
+![Concept art do cachorro caramelo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concept%20arts/concept2.jpg)
+
 ### Caramelo
 #### Detalhes do personagem
 - **Cores do personagem:** a cor original do animal. <br>
