@@ -3,11 +3,16 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 
 ### Concepts gerais
 
-### Fase Baixo Augusta
+### Fase Baixa Augusta
+
+ ![Baixa Augusta](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/38b3bb3b-3e6a-4864-b21f-77c99357befd)
+
 #### Detalhes da fase
-- 
+- Será a fase onde os Lobos-guará terão uma base. o ambiente será todo destruído e com a vegetação tomando o local, com diversos resquícios da sociedade humana, como as suas construções formas de protesto.
+
+- cores predominantes verdes e cinza, simbolizando o abandono da cidade e como a vida tomou tal local. Com também alguns detalhes e cores desbotadas. Céu laranja simbolizando o entardecer.
 #### Concepts da fase
-![Concept art do Baixo Augusta](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/baixoaugusta1.jpg)
+
 
 ### Fase Memorial da América Latina
 #### Detalhes da fase
