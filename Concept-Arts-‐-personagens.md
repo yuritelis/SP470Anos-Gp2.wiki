@@ -49,6 +49,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/e82b7329-ffbf-4404-b660-ead3581a9f09) <br>
 
 #### Concepts do personagem
+![Concept art digitalizada da cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/cutia1.jpg)
 
 ### Lobo guará
 #### Cores do personagem
@@ -70,7 +71,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 - **Roupas do personagens:** usa uma balaclava que mostra apenas o fucinho. <br>
 
 ##### Concepts do personagem
-
+![Concept art digitalizada dos lobos guará capangas](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/guaracapanga1.jpg)
 
 ### Harpia
 #### Detalhes do personagem
