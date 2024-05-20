@@ -3,6 +3,18 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 
 ### Concepts gerais
 
+
+### Fase Memorial da América Latina
+
+#### Concepts da fase
+
+![memorial oficial](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/9521e3f1-e418-4ffa-bca4-28c8286834be)
+
+#### Detalhes da fase
+- 
+
+
+
 ### Fase Baixa Augusta
 
 #### Concepts da fase
@@ -13,16 +25,6 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 
 - cores predominantes verdes e cinza, simbolizando o abandono da cidade e como a vida tomou tal local. Com também alguns detalhes e cores desbotadas. Céu laranja simbolizando o entardecer.
 
-
-
-### Fase Memorial da América Latina
-
-#### Concepts da fase
-
-![memorial oficial](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/9521e3f1-e418-4ffa-bca4-28c8286834be)
-
-#### Detalhes da fase
-- 
 
 
 
