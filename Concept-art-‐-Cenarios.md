@@ -11,7 +11,9 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 ![memorial oficial](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/9521e3f1-e418-4ffa-bca4-28c8286834be)
 
 #### Detalhes da fase
-- 
+- a fase se passa no memorial da américa latina um tempo depois da dominação dos Lobos-guará, ele esta bem destruído e será o local de execução do DJ BTV. o jogador passará "furtivamente" entre os lobos-guará para o salvar.
+
+- a fase bem destruida tem bastante cores verdes da invasão da vegetação, e bem cinza representando o abandono da sociedade e
 
 
 
