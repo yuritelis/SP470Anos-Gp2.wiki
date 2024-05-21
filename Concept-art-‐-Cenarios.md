@@ -31,7 +31,7 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 #### Concepts da fase
 ![Concept art do Minhocão](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/minhocao1.jpg) <br>
 #### Detalhes da fase
-- Nesta fase, o cachorro Caramelo terá que fazer um parkour para perseguir seus inimigos. Como a cidade está dominada pela floresta e pela destruição, o asfalto está cheio de buracos, as plantas dominam aos poucos o concreto e tem postes caídos, o que dificulta o trajeto do protagonista.
+- Nesta fase, o cachorro Caramelo terá que fazer um parkour para fugir de seus inimigos. Como a cidade está dominada pela floresta e pela destruição, o asfalto está cheio de buracos, as plantas dominam aos poucos o concreto e tem postes caídos, o que dificulta o trajeto do protagonista.
 
 - As cores são mais escuras e esverdeadas, mostrando que o Minhocão foi tomado pela harpia e que não é a mesma coisa de antes.
 
@@ -39,7 +39,7 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 #### Concepts da fase
 ![Concept art da Estrada Velha de Santos](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/estradavelha1.jpg) <br>
 #### Detalhes da fase
-- Nesta fase, o Caramelo perseguirá o lobo guará e a harpia junto de Ayrton Senna pela estrada sinuosa cheia de plantas, rachaduras e buracos, até que consiga pegar os vilões e chegar no covil da harpia.
+- Nesta fase, com a ajuda de Ayrton Senna, o Caramelo fugirá pela estrada sinuosa cheia de plantas, rachaduras e buracos, se defendendocom projéteis até que consiga derrotar o lobo guará e descubra que o verdadeiro vilão na verdade é a harpia.
 
 - A fase possui cores mais verdes mostrando, assim como no Minhocão, a dominação da floresta no estado de São Paulo.
 
