@@ -16,8 +16,8 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/412cede6-3bea-46ab-9667-ee87b5985b54) <br>
 
 #### Concepts do personagem
-![Concept art do cachorro caramelo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/caramelo1.jpg) <br>
-![Concept art digitalizada do cachorro caramelo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/caramelo2.jpg) <br>
+![Concept art do cachorro caramelo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/caramelo1.jpg) <br>
+![Concept art digitalizada do cachorro caramelo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/caramelo2.jpg) <br>
 
 ### Pacu
 #### Detalhes do personagem
@@ -37,7 +37,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 - **Cores do personagens:** amarelo e marrom, cores características do animal. <br>
 - **Roupas do personagens:** óculos do modelo juliette, colete laranja e fone preto com LED RGB. <br>
 #### Concepts do personagem
-![Concept art digitalizada do bem-te-vi](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/bemtevi1.jpg) <br>
+![Concept art digitalizada do bem-te-vi](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/bemtevi1.jpg) <br>
 
 ### Cutia
 #### Detalhes do personagem
@@ -49,7 +49,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/e82b7329-ffbf-4404-b660-ead3581a9f09) <br>
 
 #### Concepts do personagem
-![Concept art digitalizada da cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/cutia1.jpg)
+![Concept art digitalizada da cutia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/cutia1.jpg)
 
 ### Lobo guará
 #### Cores do personagem
@@ -62,7 +62,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 - **Roupas do personagens:** usa uma máscara preta e uma capa preta com detalhe vermelho e interior amarelo, mostrando sua fidelidade à harpia. <br>
 
 ##### Concepts do personagem
-![Concept art digitalizada do lobo guará líder](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/guaralider1.jpg) <br>
+![Concept art digitalizada do lobo guará líder](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/guaralider1.jpg) <br>
 
 #### Capangas
 ##### Detalhes do personagem
@@ -71,7 +71,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 - **Roupas do personagens:** usa uma balaclava que mostra apenas o fucinho. <br>
 
 ##### Concepts do personagem
-![Concept art digitalizada dos lobos guará capangas](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/guaracapanga1.jpg)
+![Concept art digitalizada dos lobos guará capangas](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/guaracapanga1.jpg)
 
 ### Harpia
 #### Detalhes do personagem
@@ -83,7 +83,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/65534dc9-442b-4d47-ac0e-bf3095c8b849) <br>
 
 #### Concepts do personagem
-![Concept art digitalizada da harpia em repouso](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/harpia1.jpg) <br>
+![Concept art digitalizada da harpia em repouso](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/harpia1.jpg) <br>
 ![Concept art da harpia em modo de ataque](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/harpia2.jpg)
 
 ### Ayrton Senna
@@ -92,4 +92,4 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 - **Cores do personagens:** tanto ele quanto o seu carro terão suas cores originais. <br>
 - **Roupas do personagens:** sua roupa será seu uniforme de corrida. <br>
 #### Concepts do personagem
-![Concept art digitalizada do Ayrton Senna](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/ayrtonsenna1.jpg)
+![Concept art digitalizada do Ayrton Senna](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/ayrtonsenna1.jpg)
