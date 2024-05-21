@@ -3,7 +3,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 
 # Personagens
 ## Concepts gerais
-![Concept art de quase todos os personagens](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens1.jpg) <br>
+![Concept art de quase todos os personagens](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/personagens1.jpg) <br>
 
 ## Concepts do personagem
 ### Caramelo
