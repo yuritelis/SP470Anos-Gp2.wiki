@@ -83,7 +83,8 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/65534dc9-442b-4d47-ac0e-bf3095c8b849) <br>
 
 #### Concepts do personagem
-
+![Concept art digitalizada da harpia em repouso](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/harpia1.jpg) <br>
+![Concept art da harpia em modo de ataque](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/harpia2.jpg)
 
 ### Ayrton Senna
 #### Detalhes do personagem
@@ -91,7 +92,4 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 - **Cores do personagens:** tanto ele quanto o seu carro terão suas cores originais. <br>
 - **Roupas do personagens:** sua roupa será seu uniforme de corrida. <br>
 #### Concepts do personagem
-
-
-
-
+![Concept art digitalizada do Ayrton Senna](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/ayrtonsenna1.jpg)
