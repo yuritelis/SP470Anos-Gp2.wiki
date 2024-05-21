@@ -47,4 +47,4 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 #### Concepts da fase
 
 #### Detalhes da fase
-- 
+- Fase onde o Caramelo vai combater a harpia e acabar com a sua ditadura e soberania.
