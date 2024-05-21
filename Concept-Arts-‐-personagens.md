@@ -29,7 +29,7 @@ Nesta página da Wiki terão os concept arts dos personagens e das fases do jogo
 ![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/224cba61-e1f6-40b5-89c2-66c835ed6852) <br>
 
 #### Concepts do personagem
-
+![Concept art digitalizada do pacu](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/personagens/pacu1.jpg) <br>
 
 ### Bem-Te-Vi
 #### Detalhes do personagem
