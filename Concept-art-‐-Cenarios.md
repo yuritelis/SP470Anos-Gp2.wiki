@@ -29,7 +29,7 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 
 ### Fase Minhocão
 #### Concepts da fase
-![Concept art do Minhocão](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/minhocao1.jpg) <br>
+![Concept art do Minhocão](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/locais/minhocao1.jpg) <br>
 #### Detalhes da fase
 - Nesta fase, o cachorro Caramelo terá que fazer um parkour para fugir de seus inimigos. Como a cidade está dominada pela floresta e pela destruição, o asfalto está cheio de buracos, as plantas dominam aos poucos o concreto e tem postes caídos, o que dificulta o trajeto do protagonista.
 
@@ -37,7 +37,7 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 
 ### Fase Estrada Velha de Santos
 #### Concepts da fase
-![Concept art da Estrada Velha de Santos](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/estradavelha1.jpg) <br>
+![Concept art da Estrada Velha de Santos](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/concepts/locais/estradavelha1.jpg) <br>
 #### Detalhes da fase
 - Nesta fase, com a ajuda de Ayrton Senna, o Caramelo fugirá pela estrada sinuosa cheia de plantas, rachaduras e buracos, se defendendocom projéteis até que consiga derrotar o lobo guará e descubra que o verdadeiro vilão na verdade é a harpia.
 
