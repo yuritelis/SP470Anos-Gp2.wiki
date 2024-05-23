@@ -45,6 +45,7 @@ As fases num geral têm tons mais escuros e esverdeados, mostrando que a harpia 
 
 ### Fase Palácio Horto
 #### Concepts da fase
+![Concept art do Palácio do Horto Florestal](https://github.com/yuritelis/SP470AnosGp2/blob/main/img/concepts/locais/p%C3%A1lacio%20horto%20florestal.jpg)
 
 #### Detalhes da fase
 - Fase onde o Caramelo vai combater a harpia e acabar com a sua ditadura e soberania.
