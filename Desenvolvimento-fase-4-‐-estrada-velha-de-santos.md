@@ -1,17 +1,24 @@
-## Responsáveis pelo desenvolvimento
-João lucas e Gabriele Batista.
+## Responsáveis pelo Desenvolvimento
+- João Lucas
+- Gabriele Batista
 
-## acesso 
- - link de acesso ao drive onde está a cena:
+## Acesso 
+- [Link de acesso ao drive onde está a cena](URL_DO_DRIVE)
 
-(Link aqui)
+## Desenvolvimento
 
-## desenvolvimento
+Para o desenvolvimento da cena, foram utilizados assets livres para uso disponíveis na Asset Store do Unity. Esses assets foram modificados para ambientar a Estrada Velha de Santos.
 
-- Para o desenvolvimento da cena foi pego assets livres para uso na asset store do unity, e também foram modificados para ambientar a estrada velha de santos.
+Para a modelagem do carro de corrida McLaren MP4/8A, foi usado o conceito artístico (concept art) e o software de modelagem **Blender**.
 
-- foi usado o conserto art do carro de corrida McLaren MP4/8A, para modelar usando o software de modelagem **blender**.
-(Print do blender)
-## prints da cena 
+![Print do Blender](URL_DO_PRINT)
 
-## vídeo de demonstração da cena
+## Prints da Cena
+
+![Print da Cena 1](URL_DO_PRINT_1)
+![Print da Cena 2](URL_DO_PRINT_2)
+![Print da Cena 3](URL_DO_PRINT_3)
+
+## Vídeo de Demonstração da Cena
+
+[Link para o vídeo de demonstração](https://youtu.be/c_wptR0w7cA)
