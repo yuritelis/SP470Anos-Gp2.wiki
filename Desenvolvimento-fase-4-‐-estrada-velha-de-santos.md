@@ -6,7 +6,6 @@
 - [Link de acesso ao drive onde está a cena](https://drive.google.com/file/d/1dVsULdpGABhrebNafGciOg2dNqYRKcli/view?usp=sharing)
 
 ## Vídeo de Demonstração da Cena
-
 - [Link para o vídeo de demonstração](https://youtu.be/c_wptR0w7cA)
 
 ## Desenvolvimento
@@ -17,29 +16,28 @@ Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam c
     - Desenvolvemos um script que controla a movimentação do carro.
     - Adicionamos uma área de colisão para o carro: se ele se afastar desta área, mesmo que caia no buraco, o jogador perderá a fase.
 
-2. **Script de Comportamento do Águia**:
+2. **Script de Comportamento da Águia**:
     - Criamos um script para que o pássaro siga uma trajetória definida por waypoints ao longo da estrada.
-    - Fizemos o águia lançar ovos na estrada durante a perseguição a cada 3 segundos, para dificultar a jogabilidade, se o carro encosta nestes ovos, perderá a fase.  
-    - O pássaro possui uma área de colisão e, caso o carro saia desta área, o jogador será direcionado para uma cena de derrota, indicando que falhou na perseguição.
+    - Fizemos a águia lançar ovos na estrada durante a perseguição a cada 3 segundos, para dificultar a jogabilidade. Se o carro encostar nestes ovos, perderá a fase.
+    - A águia possui uma área de colisão e, caso o carro saia desta área, o jogador será direcionado para uma cena de derrota, indicando que falhou na perseguição.
 
 3. **Canvas**:
-Utilizamos o UI Canvas para criar as telas de derrota e vitória, que são exibidas ao final de cada cena, adicionando botões como Tente Novamente ou Prosseguir para a Próxima fase caso o jogador passe a fase e uma Imagem do famoso Ayrton Cena como condição de vitória.
+    - Utilizamos o UI Canvas para criar as telas de derrota e vitória, que são exibidas ao final de cada cena, adicionando botões como Tente Novamente ou Prosseguir para a Próxima Fase caso o jogador passe a fase e uma imagem do famoso Ayrton Senna como condição de vitória.
 
 4. **Partículas**:
-Foi configurado os parâmetros de um componente de partículas para simular um leve efeito de chuva na cena e que não pesasse muito o projeto, ficou perfeito e muito imersivo para o jogador sem atrapalhar qualquer jogabilidade.
+    - Configuramos os parâmetros de um componente de partículas para simular um leve efeito de chuva na cena. O efeito foi ajustado para não pesar muito o projeto, proporcionando uma imersão perfeita para o jogador sem atrapalhar a jogabilidade.
 
 5. **Iluminação**:
-Além disso utilizamos o componente de iluminação Fog com uma boa intensidade para simular uma neblina em toda cena desenvolvida, atrapalhando a visibilidade do usuário de enxergar os obstáculos, deixando a cena mais competitiva.
+    - Utilizamos o componente de iluminação Fog com uma boa intensidade para simular uma neblina em toda a cena, dificultando a visibilidade do usuário e tornando a cena mais competitiva.
 
 6. **Modelagem**:
-
-Para a modelagem do carro de corrida McLaren MP4/8A, foi usado o conceito artístico (concept art) e o software de modelagem **Blender**.
+    - Para a modelagem do carro de corrida McLaren MP4/8A, utilizamos o conceito artístico (concept art) e o software de modelagem **Blender**.
 
 ![Print do Blender](URL_DO_PRINT)
 
 ## Prints da Cena
 
-![](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img1.png)
-![](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img2.png)
-![](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img3.png)
-![](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img4.png)
+![Print 1](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img1.png)
+![Print 2](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img2.png)
+![Print 3](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img3.png)
+![Print 4](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img4.png)
