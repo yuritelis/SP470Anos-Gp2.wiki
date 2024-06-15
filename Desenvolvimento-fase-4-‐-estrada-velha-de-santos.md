@@ -13,10 +13,6 @@
 
 Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam compor o cenário. Esses assets foram adicionados à cena e editados para garantir que ela não ficasse muito pesada e atingisse a estética desejada. Implementamos scripts específicos para o comportamento de um carro e de um pássaro:
 
-Comportamentos:
-
-Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam compor o cenário. Esses assets foram adicionados à cena e editados para garantir que ela não ficasse muito pesada e atingisse a estética desejada. Implementamos scripts específicos para o comportamento de um carro e de um pássaro:
-
 1. **Comportamento do Carro**:
     - Desenvolvemos um script que controla a movimentação do carro.
     - Adicionamos uma área de colisão para o carro: se ele se afastar desta área, mesmo que caia no buraco, o jogador perderá a fase.
