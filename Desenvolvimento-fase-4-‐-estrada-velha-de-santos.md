@@ -41,3 +41,4 @@ Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam c
 ![Print 2](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img2.png)
 ![Print 3](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img3.png)
 ![Print 4](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img4.png)
+![Print 5](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img5.png)
