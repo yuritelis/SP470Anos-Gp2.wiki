@@ -36,7 +36,7 @@ Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam c
 7. **Modelagem**:
     - Para a modelagem do carro de corrida McLaren MP4/8A, utilizamos o conceito artístico (concept art) e o software de modelagem **Blender**.
 
-![Print do Blender](URL_DO_PRINT)
+![Print do Blender](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/blender.png)
 
 ## Prints da Cena
 
