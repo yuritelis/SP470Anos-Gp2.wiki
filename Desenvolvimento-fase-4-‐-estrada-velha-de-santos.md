@@ -7,7 +7,7 @@
 
 ## Vídeo de Demonstração da Cena
 
-[Link para o vídeo de demonstração](https://youtu.be/c_wptR0w7cA)
+- [Link para o vídeo de demonstração](https://youtu.be/c_wptR0w7cA)
 
 ## Desenvolvimento
 
