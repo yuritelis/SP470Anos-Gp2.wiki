@@ -15,9 +15,10 @@ Para a modelagem do carro de corrida McLaren MP4/8A, foi usado o conceito artís
 
 ## Prints da Cena
 
-![Print da Cena 1](URL_DO_PRINT_1)
-![Print da Cena 2](URL_DO_PRINT_2)
-![Print da Cena 3](URL_DO_PRINT_3)
+(https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img1.png)
+(https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img2.png)
+(https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img3.png)
+(https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img4.png)
 
 ## Vídeo de Demonstração da Cena
 
