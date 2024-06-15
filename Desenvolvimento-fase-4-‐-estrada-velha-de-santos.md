@@ -23,6 +23,8 @@ Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam c
 
 Além disso, utilizamos o UI Canvas para criar as telas de derrota e vitória, que são exibidas ao final de cada cena, adicionando botões como Tente Novamente u Prosseguir para a Próxima fase caso o jogador passe a fase.
 
+**Modelagem**:
+
 Para a modelagem do carro de corrida McLaren MP4/8A, foi usado o conceito artístico (concept art) e o software de modelagem **Blender**.
 
 ![Print do Blender](URL_DO_PRINT)
