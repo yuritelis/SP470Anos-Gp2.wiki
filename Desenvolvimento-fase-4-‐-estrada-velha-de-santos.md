@@ -3,7 +3,7 @@
 - Gabriele Batista
 
 ## Acesso 
-- [Link de acesso ao drive onde está a cena](URL_DO_DRIVE)
+- [Link de acesso ao drive onde está a cena](https://drive.google.com/file/d/1dVsULdpGABhrebNafGciOg2dNqYRKcli/view?usp=sharing)
 
 ## Desenvolvimento
 
