@@ -21,9 +21,7 @@ Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam c
     - Criamos um script para que o pássaro siga uma trajetória definida por waypoints ao longo da estrada.
     - O pássaro possui uma área de colisão e, caso o carro saia desta área, o jogador será direcionado para uma cena de derrota, indicando que falhou na perseguição.
 
-Além disso, utilizamos o UI Canvas para criar as telas de derrota e vitória, que são exibidas ao final de cada cena.
-
-No canvas, criamos botões para reiniciar a fase e fechar a aplicação, utilizando uma imagem do cachorro caramelo (o protagonista) como fundo. Em seguida, adicionamos os scripts necessários para o funcionamento desses botões. Também implementamos três tipos de iluminação: Directional Light (para a luz ambiente), Spot Light (para as luzes dos postes) e Point Light (para as luzes nas estruturas caídas pelo viaduto). Scripts foram adicionados à Directional Light para rotação e à Spot Light para destruição.
+Além disso, utilizamos o UI Canvas para criar as telas de derrota e vitória, que são exibidas ao final de cada cena, adicionando botões como Tente Novamente u Prosseguir para a Próxima fase caso o jogador passe a fase.
 
 Para a modelagem do carro de corrida McLaren MP4/8A, foi usado o conceito artístico (concept art) e o software de modelagem **Blender**.
 
