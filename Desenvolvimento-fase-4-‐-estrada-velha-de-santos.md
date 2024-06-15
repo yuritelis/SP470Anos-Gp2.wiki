@@ -2,8 +2,12 @@
 - João Lucas
 - Gabriele Batista
 
-## Acesso 
+## Acesso
 - [Link de acesso ao drive onde está a cena](https://drive.google.com/file/d/1dVsULdpGABhrebNafGciOg2dNqYRKcli/view?usp=sharing)
+
+## Vídeo de Demonstração da Cena
+
+[Link para o vídeo de demonstração](https://youtu.be/c_wptR0w7cA)
 
 ## Desenvolvimento
 
@@ -19,7 +23,3 @@ Para a modelagem do carro de corrida McLaren MP4/8A, foi usado o conceito artís
 ![](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img2.png)
 ![](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img3.png)
 ![](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/img4.png)
-
-## Vídeo de Demonstração da Cena
-
-[Link para o vídeo de demonstração](https://youtu.be/c_wptR0w7cA)
