@@ -39,6 +39,11 @@ Por fim, pelo Blender, foi modelado os lobos-guará que estão espalhados pela c
 ## Modelos 3D originais
 
 ### Lobo Guará
+![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/d154491d-576e-43c4-bac2-371c64197551)
+
+### Lobo Guará olhos vermelhos
+![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/9f934267-8c41-482e-8ad6-60bea163c6a0)
+
 
 ## Scripts
 
