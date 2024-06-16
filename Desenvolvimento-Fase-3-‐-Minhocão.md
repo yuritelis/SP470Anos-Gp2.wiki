@@ -42,15 +42,15 @@ Por fim, pelo Blender, foi modelado os lobos-guará que estão espalhados pela c
 
 ## Scripts
 
-### TrocarF - Script usado na troca de Cenas 
-- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/trocarF.cs
+### TrocarF - Script usado na troca de Cenas no Menu
+- Link do Script: [Script Menu](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/trocarF.cs)
 
 ### Tempo - Script para contagem de tempo do jogo, quando acaba o jogador perde
-- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/tempo.cs
+- Link do Script: [Script Tempo](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/tempo.cs)
 
 ### Iluminção - Script que manipula as iluminações do cenário, desde destrui-las e mover elas
-- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/tempo.cs
+- Link do Script: [Script Iluminação](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/tempo.cs)
 
 ### Buraco - Script que elimina o jogador
-- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/buracos.cs
+- Link do Script: [Script Eliminação](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/buracos.cs)
 
