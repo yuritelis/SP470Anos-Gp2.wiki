@@ -30,4 +30,27 @@ Por fim, pelo Blender, foi modelado os lobos-guará que estão espalhados pela c
 ![Minhocão](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/03263dee-6ac5-44c6-b0c1-0f55911ffff9)
 
 ## ASSETS
+### Prédios caindo<br>
+![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/5af7f79b-75a1-4dad-bc30-0177243771ac)
+
+### Estrutas (rua, ponte, postes, barreiras)<br>
+![image](https://github.com/yuritelis/SP470Anos-Gp2/assets/127865166/1702671f-a6dc-4d15-a463-fec52b958a9a)
+
+## Modelos 3D originais
+
+### Lobo Guará
+
+## Scripts
+
+### TrocarF - Script usado na troca de Cenas 
+- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/trocarF.cs
+
+### Tempo - Script para contagem de tempo do jogo, quando acaba o jogador perde
+- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/tempo.cs
+
+### Iluminção - Script que manipula as iluminações do cenário, desde destrui-las e mover elas
+- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/tempo.cs
+
+### Buraco - Script que elimina o jogador
+- Link do Script: https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsMinhocao/buracos.cs
 
