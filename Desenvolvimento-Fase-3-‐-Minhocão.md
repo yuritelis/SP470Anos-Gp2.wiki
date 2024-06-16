@@ -1,7 +1,7 @@
 ## RESPONSÁVEIS PELO DESENVOLVIMENTO
 Robert Caio Gomes Mota e Yuri Telis Garcia
 ## Acesso
- - Link de acesso para o Drive onde esta os arquivos brutos da cena: https://drive.google.com/drive/folders/1G9SrHi6rRct1ppWSqH7ehQQU9RoSv7uN?usp=sharing
+ - Link de acesso para o Drive onde esta os arquivos brutos da cena: [Minhocão](https://drive.google.com/drive/folders/1G9SrHi6rRct1ppWSqH7ehQQU9RoSv7uN?usp=sharing)
 ## DESENVOLVIMENTO
 Para o início do desenvolvimento, foram separados os assets que iriam compor o cenário e eles foram adicionados à cena e editados, de modo que a cena não ficasse tão pesada e da forma que nós gostaríamos que ficasse. Em seguida, foi adicionado os scripts de movimentação (o qual foi adicionado à câmera) e um script de tempo (o qual define quando o lobo-guará irá capturar o personagem e está ligado à imagem do lobo no canto superior esquerdo da tela, mostrando o quão perto o inimigo está do personagem). <br>
 No canvas, foi criado os botões de reiniciar a fase e o de fechar a aplicação com uma imagem do cachorro caramelo (o protagonista) de fundo, e em seguida, foi adicionados os scripts dos botões. Foram adicionados também três tipos de iluminação, Directional Light (a luz ambiente), Spot Light (as luzes dos postes) e Point Light (as luzes nas estruturas que estão caídas pelo viaduto), e foram adicionados scripts na Directional Light para rotação e na Spot Light para destruir. <br>
