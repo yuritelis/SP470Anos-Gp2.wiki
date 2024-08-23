@@ -6,7 +6,11 @@ Para o desenvolvimento da cena, foram modelados a escultura da Mão do Oscar Nie
 Para pegar os livros, foi usado um script com Raycast que, quando o livro fosse destruído, ele iria adicionar 1 no contador do HUD e, para a decoração da biblioteca, foram escolhidos dois assets (um com estantes e o outro apenas com livros). Aos lobo guará foi adicionado um script de colisão que muda a cena para uma tela de game over. <br>
 Para salvar o DJ BTV e quebrar a placa foi usado um Raycast. Já para que o tumulto começasse, foi feito um script que, quando a placa fosse quebrada, uma perseguição vai começar e será mostrada no HUD. Por fim, para terminar o jogo, o usuário precisa concluir todas as missões e ir de encontro com Pácu, que assim que o colisor foi ativado, a fase irá terminar e seguir para a próxima.
 
-## PRINTS DA CENA
+## PRINTS
+### CENA
+
+
+### MODELAGENS
 
 
 ## LINKS
