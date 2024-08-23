@@ -10,7 +10,7 @@ Para pegar os livros, foi usado um Raycast que, quando o livro fosse destruído,
 
 ## LINKS
 ### CENA
-<a href"https://drive.google.com/drive/folders/1sSBcw_qa-BgEQPndnjQmZGHmf5k3BcZ1?usp=drive_link"> Cena do Memorial </a>
+<a href="https://drive.google.com/drive/folders/1sSBcw_qa-BgEQPndnjQmZGHmf5k3BcZ1?usp=drive_link"> Cena do Memorial </a>
 
 ### ASSETS
 <a href="https://assetstore.unity.com/packages/3d/props/furniture/alchemy-lab-props-41758"> Estantes </a><br>
