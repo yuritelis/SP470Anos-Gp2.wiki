@@ -1,5 +1,5 @@
 ## AUTORES
-
+Yuri Telis Garcia e Gabriele Batista Sousa
 
 ## DESENVOLVIMENTO
 
