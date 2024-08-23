@@ -2,13 +2,15 @@
 Yuri Telis Garcia e Gabriele Batista Sousa
 
 ## DESENVOLVIMENTO
-
+Para o desenvolvimento da cena, foram modelados a escultura da Mão do Oscar Niemeyer, os prédios da Biblioteca Latino-Americana e o Salão de Atos Tiradentes e o bem-te-vi e foi utilizada a modelagem do lobo-guará usada na fase do Minhocão. Foram colocados na cena, foi adicionado uma Hinge Joint na Mão a ligando com um GameObject e, via script, foi feita um AddForce para que essa porta abra quando o jogador pegar todos os livros e destruir a placa para causar um tumulto.
+Para pegar os livros, foi usado um Raycast que, quando o livro fosse destruído, ele iria adicionar 1 no contador do HUD. 
 
 ## PRINTS DA CENA
 
 
 ## LINKS
 ### CENA
+<a href"https://drive.google.com/drive/folders/1sSBcw_qa-BgEQPndnjQmZGHmf5k3BcZ1?usp=drive_link"> Cena do Memorial </a>
 
 ### ASSETS
 <a href="https://assetstore.unity.com/packages/3d/props/furniture/alchemy-lab-props-41758"> Estantes </a><br>
