@@ -10,6 +10,8 @@ Para salvar o DJ BTV e quebrar a placa foi usado um Raycast. Já para que o tumu
 ### CENA
 ![image](https://github.com/user-attachments/assets/6b42de61-d9fb-4343-bf37-70c326ef3d36)
 
+![image](https://github.com/user-attachments/assets/61251e3d-e351-434c-b73b-8113bd72a0aa)
+
 
 ### MODELAGENS
 
