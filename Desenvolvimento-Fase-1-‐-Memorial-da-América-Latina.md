@@ -2,7 +2,7 @@
 Yuri Telis Garcia e Gabriele Batista Sousa
 
 ## DESENVOLVIMENTO
-Para o desenvolvimento da cena, foram modelados a escultura da Mão do Oscar Niemeyer, o bem-te-vi, a placa com a escrita "Memorial" os prédios da Biblioteca Latino-Americana e o Salão de Atos Tiradentes e foi utilizada a modelagem do lobo guará usada na fase do Minhocão. Foram colocados na cena, foi adicionado uma Hinge Joint na Mão a ligando com um GameObject e, via script, foi feita um AddForce para que essa porta abra quando o jogador pegar todos os livros e destruir a placa para causar um tumulto. <br>
+Para o desenvolvimento da cena, foram modelados a escultura da Mão do Oscar Niemeyer, o bem-te-vi, o Pacu, a placa com a escrita "Memorial" os prédios da Biblioteca Latino-Americana e o Salão de Atos Tiradentes e foi utilizada a modelagem do lobo guará usada na fase do Minhocão. Foram colocados na cena, foi adicionado uma Hinge Joint na Mão a ligando com um GameObject e, via script, foi feita um AddForce para que essa porta abra quando o jogador pegar todos os livros e destruir a placa para causar um tumulto. <br>
 Para pegar os livros, foi usado um script com Raycast que, quando o livro fosse destruído, ele iria adicionar 1 no contador do HUD e, para a decoração da biblioteca, foram escolhidos dois assets (um com estantes e o outro apenas com livros). Aos lobo guará foi adicionado um script de colisão que muda a cena para uma tela de game over. <br>
 Para salvar o DJ BTV e quebrar a placa foi usado um Raycast. Já para que o tumulto começasse, foi feito um script que, quando a placa fosse quebrada, uma perseguição vai começar e será mostrada no HUD. Por fim, para terminar o jogo, o usuário precisa concluir todas as missões e ir de encontro com Pácu, que assim que o colisor foi ativado, a fase irá terminar e seguir para a próxima.
 
@@ -23,7 +23,23 @@ Para salvar o DJ BTV e quebrar a placa foi usado um Raycast. Já para que o tumu
 ![image](https://github.com/user-attachments/assets/3cba1ab3-a1bb-48a8-9d77-2cc558f146d3)
 
 ### MODELAGENS
+#### Biblioteca Latino-Americana
+![Biblioteca Latino-americana](https://github.com/user-attachments/assets/16599404-5909-4133-ab89-15faf9b0ae41)
 
+#### Salão de Atos Tiradentes
+![Salão de Atos Tiradentes](https://github.com/user-attachments/assets/439f2eda-ac2e-4015-a6dc-1989002b68fd)
+
+#### Mão do Memorial da América Latina
+![Mão do Memorial](https://github.com/user-attachments/assets/987d7b64-a5fd-476f-8958-7048033e5dcd)
+
+#### Placa
+![Placa](https://github.com/user-attachments/assets/ba063a7f-3fb2-4ea2-8829-c6c97b7ee53e)
+
+#### DJ BTV
+![DJ Btv](https://github.com/user-attachments/assets/fecf54b6-ec94-4a7e-9f75-a401b0587448)
+
+#### Velho Pácu
+![Pacu](https://github.com/user-attachments/assets/361666f4-0804-45ba-a2f0-f359d6611e3a)
 
 ## LINKS
 ### CENA
