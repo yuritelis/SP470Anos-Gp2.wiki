@@ -88,7 +88,13 @@
 
 ## Scripts 
 
-- Script de derrota do player após contato com Lobo-Guará: [Collision](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/Scripts%20Augusta/Collission.cs)
+### Script de derrota do player após contato com Lobo-Guará
+**- Link Script: [Collision](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/Scripts%20Augusta/Collission.cs)**
 
+### Script para mudança de cenas 
+**- Link Script: [Menu](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/Scripts%20Augusta/Menu.cs)**
+
+### Script geral, atacar Lobo-Guará, libertar e contagem 
+**- Link Script: [Inimigos](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/Scripts%20Augusta/inimigos.cs)**
 
 
