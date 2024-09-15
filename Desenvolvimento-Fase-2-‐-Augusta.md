@@ -4,6 +4,9 @@
 ## Acesso a Cena
 - Link do arquivo bruto no drive: [Augusta](https://drive.google.com/file/d/1L8v5zYmRtLiLb9XnM9tY9z3HovNM4aa8/view?usp=sharing)
 
+## Vídeo da Gameplay
+- Link para Drive com o video: [Video Augusta](https://drive.google.com/file/d/1Mtc1-Cvkf8DpikXZHfXPwsiXDXdyDp1-/view?usp=sharing)
+
 ## Desenvolvimento
 - O desenvolvimento se deu inicio com a separação de alguns assets além dos já usados nas cenas anteriores, junto das modelagens também produzidas anteriormente. Na produção da cena continuou com a elaboração dos scripts antes de toda a parte estética da cena em si, scripts esses como, morder os lobos e adicionar em um contador e a libertação das cutias na jaula também adicionando em um contador. Após isso foi feito scripts baseando-se em joints em torres para serem derrubadas, a abertura das jaulas, e na destruição de uma barreira de barris. Com toda a estrutura logica e funcional do projeto feita partimos para a distribuição dos elementos como os prédios, lobos, jaulas, torres e outras telas como Menu e Gameover. A tela de Menu foi produzida como um conceito da natureza dominando partes da cidade, com um poste de luz em meio as arvores, a tela de Gameover era mais simples com um titulo de Gameover e as opções de continuidade da preferencia do jogador. na interfacer do jogador no canto superior esqeurda temos o contador dos lobos mordidos e no direito o contador de cotias libertas.
 
