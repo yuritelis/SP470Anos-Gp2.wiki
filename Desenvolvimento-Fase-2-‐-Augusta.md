@@ -97,4 +97,7 @@
 ### Script geral, atacar Lobo-Guará, libertar e contagem 
 **- Link Script: [Inimigos](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/Scripts%20Augusta/inimigos.cs)**
 
+## Trilha sonora
+- passa uma sensação de um local furtivo  porém mais frenética depois de iniciar a ação da fase com a caça dos Lobos-Guará
+
 
