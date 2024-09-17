@@ -101,6 +101,6 @@
 **- Link Script: [Inimigos](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/Scripts%20Augusta/inimigos.cs)**
 
 ## Trilha sonora
-- passa uma sensação de um local furtivo  porém mais frenética depois de iniciar a ação da fase com a caça dos Lobos-Guará
+- Musica Lobos: [Lobos musica](https://drive.google.com/file/d/1Wdh5ZHI6W0tYrTZy3e4CLjUHceqCm-gj/view?usp=sharing)
 
 
