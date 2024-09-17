@@ -1,5 +1,5 @@
 ## Responsáveis pelo desenvolvimento
-- Robert Caio Gomes Mota
+- Robert Caio Gomes Mota e Filipe Custodio
 
 ## Acesso a Cena
 - Link do arquivo bruto no drive: [Augusta](https://drive.google.com/file/d/1L8v5zYmRtLiLb9XnM9tY9z3HovNM4aa8/view?usp=sharing)
