@@ -64,5 +64,26 @@
 
 ## Scripts usados
 
-### 
+### Script para Harpia, contém sua vida e sua movimentação
 
+- Link script: [Harpia](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsHorto/harpia.cs)
+
+### Script para o player lançar as pedras
+
+- Link Script: [jogador](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsHorto/jogador.cs)
+
+### Script para adicionar força a pedra e destruir ela 
+
+- Link Script [Pedra](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsHorto/pedra.cs)
+
+### Script para lançar pena no player
+
+- Link Script: [Pena](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsHorto/pena.cs)
+
+### Script para entrar no território da Harpia
+
+- Link Script: [Portao](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/Scripts/ScriptsHorto/portao.cs)
+
+## Musicas 
+
+- Musica Harpia: [Harpia Boss](https://drive.google.com/file/d/1XEIpWkWFysvwkzE9M1plxFANot253HTs/view?usp=sharing)
