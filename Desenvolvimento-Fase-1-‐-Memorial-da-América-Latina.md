@@ -46,6 +46,9 @@ Para o tumulto, foi feito no script da placa um raycast que quando a placa for a
 ### CENA
 <a href="https://drive.google.com/drive/folders/1sSBcw_qa-BgEQPndnjQmZGHmf5k3BcZ1?usp=drive_link"> Cena do Memorial </a>
 
+### GRAVAÇÃO DA TELA
+<a href="https://drive.google.com/drive/folders/1DgIXHBggn18ikDjvZ91mGm9vMmqWZJrC?hl=pt_BR"> Gravação da tela do Memorial </a>
+
 ### ASSETS
 <a href="https://assetstore.unity.com/packages/3d/props/furniture/alchemy-lab-props-41758"> Estantes </a><br>
 ![image](https://github.com/user-attachments/assets/56582332-3e12-41f2-95b0-4c12d3c61a67)
