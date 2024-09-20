@@ -30,10 +30,8 @@ Para iniciar o desenvolvimento, selecionamos e organizamos os assets que iriam c
 5. **Iluminação**:
     - Utilizamos o componente de iluminação Fog com uma boa intensidade para simular uma neblina em toda a cena, dificultando a visibilidade do usuário e tornando a cena mais competitiva.
 
-6. **Áudio**:
-    - Na cena Principal está tocando no fundo Pelados em Santos - Mamonas Assassinas, Na cena de derrota há um efeito sonoro de batida de carro, e na cena de vitória toca o tema do Ayrton Sena campeão ai finalizar a fase.
 
-7. **Modelagem**:
+6. **Modelagem**:
     - Para a modelagem do carro de corrida McLaren MP4/8A, utilizamos o conceito artístico (concept art) e o software de modelagem **Blender**.
 
 ![Print do Blender](https://github.com/yuritelis/SP470Anos-Gp2/blob/main/img/img_EstradaVelha/blender.png)
