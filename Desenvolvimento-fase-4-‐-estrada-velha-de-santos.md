@@ -3,10 +3,10 @@
 - Gabriele Batista
 
 ## Acesso
-- [Link de acesso ao drive onde está a cena](https://drive.google.com/file/d/1dVsULdpGABhrebNafGciOg2dNqYRKcli/view?usp=sharing)
+- [Link de acesso ao drive onde está a cena](https://drive.google.com/file/d/1yEZ5nYwIXgWSeY6Fnz9wbghIgF5vP006/view?usp=sharing)
 
 ## Vídeo de Demonstração da Cena
-- [Link para o vídeo de demonstração](https://youtu.be/c_wptR0w7cA)
+- [Link para o vídeo de demonstração](https://youtu.be/aBA2L4fcjV4)
 
 ## Desenvolvimento
 
