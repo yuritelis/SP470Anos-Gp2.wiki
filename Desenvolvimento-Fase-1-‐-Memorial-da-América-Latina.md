@@ -1,6 +1,10 @@
 ## AUTORES
 Yuri Telis Garcia e Gabriele Batista Sousa
 
+## DIVISÃO DE TAREFAS
+- Responsável pelas modelagens e trilha sonora: Gabriele.
+- Responsável pelo desenvolvimento (montagem de cena, procura de assets e programação): Yuri.
+
 ## DESENVOLVIMENTO
 Para o desenvolvimento da cena, foram modelados a escultura da Mão do Oscar Niemeyer, o bem-te-vi, o Pacu, a placa com a escrita "Memorial" e os prédios da Biblioteca Latino-Americana e o Salão de Atos Tiradentes, no entanto, foi reutilizada a modelagem do lobo guará usada na fase do Minhocão. Foram colocados na cena, foi adicionado uma Hinge Joint na Mão a ligando com um GameObject e, via script, foi feita um AddForce para que essa porta abra quando o jogador pegar todos os livros e bater na placa para causar um tumulto. <br>
 Para pegar os livros, foi usado um script com Raycast que, quando o livro fosse destruído, ele iria adicionar 1 no contador do HUD e, para a decoração da biblioteca, foram escolhidos dois assets (um com estantes e o outro apenas com livros). Aos lobo guará foi adicionado um script de colisão que muda a cena para uma tela de game over. <br>
